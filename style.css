@@ -1,0 +1,12 @@
+.color-box {
+      display: inline-block;   
+      width: 100px;
+      height: 100px;
+      margin: 5px;
+      border: 2px solid black;
+    }
+     #grey { background-color: grey; }
+    #white { background-color: white; }
+    #pink { background-color: pink; }
+    #green { background-color: green; }
+    #yellow { background-color: yellow; }
